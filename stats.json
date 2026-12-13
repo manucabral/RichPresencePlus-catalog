@@ -1,49 +1,53 @@
 {
-  "generated_at": 1794496313,
+  "generated_at": 1797135038,
   "stable": [
+    {
+      "folder": "youtube-music",
+      "installs": 44
+    },
+    {
+      "folder": "desktop-media",
+      "installs": 36
+    },
+    {
+      "folder": "web-media",
+      "installs": 26
+    },
+    {
+      "folder": "roblox",
+      "installs": 25
+    },
+    {
+      "folder": "netflix",
+      "installs": 20
+    },
+    {
+      "folder": "creator-tools",
+      "installs": 18
+    },
+    {
+      "folder": "ready-or-not",
+      "installs": 9
+    },
+    {
+      "folder": "dailymotion",
+      "installs": 8
+    },
     {
       "folder": "youtube",
       "installs": 8
     },
     {
-      "folder": "desktop-media",
-      "installs": 7
-    },
-    {
-      "folder": "web-media",
+      "folder": "sa-mp",
       "installs": 6
-    },
-    {
-      "folder": "youtube-music",
-      "installs": 6
-    },
-    {
-      "folder": "dailymotion",
-      "installs": 5
-    },
-    {
-      "folder": "creator-tools",
-      "installs": 4
-    },
-    {
-      "folder": "ready-or-not",
-      "installs": 4
-    },
-    {
-      "folder": "roblox",
-      "installs": 4
     },
     {
       "folder": "nepu",
-      "installs": 3
+      "installs": 4
     },
     {
-      "folder": "netflix",
-      "installs": 3
-    },
-    {
-      "folder": "sa-mp",
-      "installs": 3
+      "folder": "kick",
+      "installs": 0
     }
   ],
   "experimental": []
