@@ -1,9 +1,9 @@
 {
-  "generated_at": 1797681623,
+  "generated_at": 1797768642,
   "stable": [
     {
       "folder": "youtube-music",
-      "installs": 48
+      "installs": 50
     },
     {
       "folder": "desktop-media",
@@ -11,11 +11,11 @@
     },
     {
       "folder": "web-media",
-      "installs": 32
+      "installs": 33
     },
     {
       "folder": "roblox",
-      "installs": 31
+      "installs": 32
     },
     {
       "folder": "creator-tools",
