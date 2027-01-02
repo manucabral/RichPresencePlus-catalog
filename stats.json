@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798815334,
+  "generated_at": 1798897167,
   "stable": [
     {
       "folder": "youtube-music",
@@ -10,16 +10,16 @@
       "installs": 51
     },
     {
+      "folder": "web-media",
+      "installs": 47
+    },
+    {
       "folder": "roblox",
       "installs": 46
     },
     {
-      "folder": "web-media",
-      "installs": 45
-    },
-    {
       "folder": "creator-tools",
-      "installs": 28
+      "installs": 29
     },
     {
       "folder": "netflix",
